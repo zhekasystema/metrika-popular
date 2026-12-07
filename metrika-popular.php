@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Metrika Popular
- * Plugin URI:        https://github.com/jekfev/metrika-popular
+ * Plugin URI:        https://github.com/zhekasystema/metrika-popular
  * Description:       «Самые читаемые» по данным Яндекс.Метрики: по всему сайту или в рубрике открытой статьи. Шорткод [metrika_popular] и виджет. Most-read posts from Yandex.Metrika, site-wide or per category.
  * Version:           0.1.0
  * Requires at least: 5.5
