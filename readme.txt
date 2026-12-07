@@ -1,5 +1,5 @@
 === Metrika Popular ===
-Contributors: jekfev
+Contributors: zhekasystema
 Tags: popular posts, yandex metrika, most read, widget, shortcode
 Requires at least: 5.5
 Tested up to: 6.6
